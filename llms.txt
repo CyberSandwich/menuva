@@ -2,7 +2,7 @@
 
 > Digital restaurant menu platform. Browse menus, view allergens, dietary info, and prices.
 
-menuva is a digital dining menu platform that lets diners browse restaurant menus on the web and on iOS. Restaurants upload their menus with full dish details including prices, allergen declarations, dietary suitability, ingredient statements, nutrition data, and customisation options. Diners can filter and search menus by dietary needs.
+menuva is a digital dining menu platform that lets diners browse restaurant menus on the web. Restaurants upload their menus with full dish details including prices, allergen declarations, dietary suitability, ingredient statements, nutrition data, and customisation options. Diners can filter and search menus by dietary needs.
 
 ## Website: https://menuva.co.uk
 
@@ -21,10 +21,10 @@ menuva is a digital dining menu platform that lets diners browse restaurant menu
 - [Terms & Conditions](https://menuva.co.uk/terms/) — Usage terms
 - [Accessibility](https://menuva.co.uk/accessibility/) — Accessibility statement
 
-## App
+## Status
 
-- App Store: https://apps.apple.com/us/app/menuva/id6756895068
-- TestFlight (beta): https://testflight.apple.com/join/y6cwz9Qm
+- Web only. The iOS app is no longer on the App Store.
+- menuva has wound down: the site and menus stay online but are no longer maintained, so menus may be out of date.
 
 ## Core capabilities
 

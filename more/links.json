@@ -4,7 +4,6 @@
     {"title": "Meet the Founder", "titleZh": "创始人", "url": "https://saputra.co.uk/", "cat": "General"},
     {"title": "Contact", "titleZh": "联系我们", "url": "/contact/", "cat": "General"},
     {"title": "FAQ", "titleZh": "常见问题", "url": "/faq/", "cat": "General"},
-    {"title": "App Store", "titleZh": "App Store", "url": "https://apps.apple.com/us/app/menuva/id6756895068", "cat": "Diners"},
     {"title": "Feedback", "titleZh": "意见反馈", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZRJYK2gEEBXD-C-Ub8LzEIjZXNjissO3IXiFIQ6J4z0_-WA/viewform", "cat": "Diners"},
     {"title": "Tutorial", "titleZh": "使用教程", "url": "/tutorial/", "cat": "Diners"},
     {"title": "Add Your Restaurant", "titleZh": "添加您的餐厅", "url": "/join/", "cat": "Restaurants"},
@@ -22,7 +21,6 @@
     {"title": "Regulatory Compliance", "titleZh": "法规合规", "url": "/compliance/", "cat": "Legal"},
     {"title": "Features", "titleZh": "功能", "url": "/features/", "cat": "Miscellaneous"},
     {"title": "Keyboard Shortcuts", "titleZh": "键盘快捷键", "url": "/shortcuts/", "cat": "Miscellaneous"},
-    {"title": "Menuva Beta", "titleZh": "Menuva 测试版", "url": "https://testflight.apple.com/join/y6cwz9Qm", "cat": "Miscellaneous"},
     {"title": "Spring Break 2026", "titleZh": "2026年春假", "url": "/spring2026/", "cat": "Miscellaneous"},
     {"title": "January 2026 Promotion", "titleZh": "2026年1月促销活动", "url": "/promo/", "cat": "Archive"}
   ]
