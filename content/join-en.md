@@ -44,10 +44,6 @@ Every venue gets a page at `menuva.co.uk/menus`. Share it on Instagram, WhatsApp
 
 Update a price, mark an item out of stock, or add a seasonal special. Diners see the change within seconds. No reprinting, no waiting.
 
-### Analytics (coming soon)
-
-In-portal analytics are launching soon. In the meantime, email [hello@menuva.co.uk](mailto:hello@menuva.co.uk) any time for a report covering views, engagement, filter usage, and top items.
-
 ## 3. Menu creation support
 
 Our team will assist new venues in onboarding their menu to remove the initial admin burden. Afterwards, onboarding is as easy as editing your menu in the [admin portal](https://admin.menuva.co.uk) whenever things change.
