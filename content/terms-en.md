@@ -2,7 +2,7 @@
 title: Terms & Conditions
 heading: Menuva Terms & Conditions
 effective: 22 March 2026
-updated: 20 April 2026
+updated: 13 December 2026
 ---
 
 These Terms & Conditions ("Terms") govern your access to and use of the Menuva mobile application, the Menuva website (menuva.co.uk), and any related services we provide (together, the "Service"). By downloading, installing, accessing, or using the Service, you agree to these Terms. If you do not agree, do not use the Service. These Terms should be read alongside our [Privacy Policy](/privacy/), [Cookie Policy](/cookies/), and [Complaints Procedure](/complaints/).
@@ -108,7 +108,7 @@ These Terms & Conditions ("Terms") govern your access to and use of the Menuva m
 
 ## 7. Apple App Store terms
 
-**7.1** If you downloaded the App from Apple's App Store, the following additional terms apply. These terms are required by Apple and supplement the rest of these Terms.
+**7.1** If you downloaded the App from Apple's App Store, the following additional terms apply. These terms are required by Apple and supplement the rest of these Terms. The App is no longer offered for download.
 
 **7.2** **Acknowledgement.** These Terms are between you and Menuva only, not Apple. Menuva, not Apple, is solely responsible for the App and its content.
 

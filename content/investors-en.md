@@ -2,7 +2,7 @@
 title: Investors
 heading: Investors
 effective: 18 March 2026
-updated: 19 April 2026
+updated: 13 December 2026
 ---
 
 Thank you for your interest in Menuva. This page outlines the opportunity, our progress, and how to start a conversation about the future of dining.
@@ -105,7 +105,7 @@ To request this information, please contact [ventures@saputra.co.uk](mailto:vent
 
 ### Achieved (as of March 2026)
 
-- Live on the iOS App Store since 12 January 2026
+- Live on the iOS App Store from 12 January to December 2026
 - 500+ users at the University of Warwick within weeks of launch
 - 20+ venues onboarded and growing rapidly
 - Web menu browsing live at menuva.co.uk

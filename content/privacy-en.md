@@ -2,7 +2,7 @@
 title: Privacy Policy
 heading: Menuva Privacy Policy
 effective: 22 March 2026
-updated: 20 April 2026
+updated: 13 December 2026
 ---
 
 This Privacy Policy is provided in accordance with the [UK General Data Protection Regulation](https://www.legislation.gov.uk/eur/2016/679/contents) (UK GDPR) and the [Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/contents) (DPA 2018). It explains how Menuva handles personal data when you use the Menuva iOS app (the "App") and the Menuva web pages we operate (the "Website") (together, the "Service"). Menuva is designed to be accountless and data-minimising, but some information (especially location data, analytics event data, and online identifiers) can still be personal data under UK GDPR. This policy should be read alongside our [Terms & Conditions](/terms/), [Cookie Policy](/cookies/), and [Complaints Procedure](/complaints/).
@@ -213,7 +213,7 @@ To opt out of analytics on the website, use the analytics toggle in the footer o
 
 ### C. Apple
 
-**6.C.1** Apple processes App Store distribution and provides developers with aggregated App Store metrics.
+**6.C.1** Apple processed App Store distribution and provided developers with aggregated App Store metrics. The App is no longer distributed through the App Store.
 
 ### D. Participating venues (aggregated only)
 

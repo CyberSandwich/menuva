@@ -2,10 +2,10 @@
 title: 常见问题
 heading: Menuva 常见问题
 effective: 2026年3月17日
-updated: 2026年4月20日
+updated: 2026年12月13日
 ---
 
-关于 Menuva 的常见问题。适用于 Menuva iOS 应用（试点）和 Menuva 网站（menuva.co.uk）。
+关于 Menuva 的常见问题。适用于 Menuva 网站（menuva.co.uk）和 Menuva iOS 应用（试点）；该应用已不再在 App Store 提供下载，已安装的应用仍可继续使用。
 
 ## 1. 什么是 Menuva
 
@@ -37,7 +37,7 @@ Menuva 是一个数字菜单平台，让用餐变得简单便捷，同时帮助�
 ## 2. 快速概览
 
 - **平台:** iPhone（iOS 17+）和 menuva.co.uk（网页）。网站提供菜单浏览，但功能较应用精简。
-- **可用性:** 可从所有 iOS App Store 地区下载，面向英国使用
+- **可用性:** iOS 应用已不再在 App Store 提供下载，已安装的应用仍可继续使用。网站仍可访问，面向英国使用
 - **账户:** 无（无需登录）
 - **点餐:** 无应用内点餐、支付或预订功能
 - **餐饮场所:** 截至 2025/2026 春季学期，已上线 26 个餐饮场所，并持续增长。请查看应用或访问 [menuva.co.uk/menus/](/menus/) 获取最新列表。
@@ -61,17 +61,17 @@ iOS 应用需要 iPhone，iOS 17 或更高版本。Menuva 网站（menuva.co.uk�
 
 ### Menuva 在哪里可用？
 
-iOS 应用可从所有 App Store 地区下载。网站可全球访问。两者均面向英国使用。
+iOS 应用已不再在 App Store 提供下载，已安装的应用仍可继续使用。网站可全球访问。两者均面向英国使用。
 
 ## 5. 为什么移动应用仅支持 iOS
 
-### 为什么移动应用仅支持 iOS？
+### 为什么移动应用曾仅支持 iOS？
 
-Menuva 移动应用目前是仅限 iOS 的试点和概念验证。目标是在真实用餐环境中验证 Menuva 是否能提供真正的价值，然后再进一步扩展。Menuva 网站（menuva.co.uk）也提供功能精简的菜单浏览。
+Menuva 移动应用曾是仅限 iOS 的试点和概念验证。目标是在真实用餐环境中验证 Menuva 是否能提供真正的价值，然后再进一步扩展。Menuva 现已结束运营，应用已不再在 App Store 提供下载。Menuva 网站（menuva.co.uk）也提供功能精简的菜单浏览。
 
 ### 会有 Android 应用吗？
 
-Android 可能会根据试点结果和反馈决定。
+不会。Menuva 已结束运营，不再计划推出其他应用。
 
 ### 如何影响下一步开发？
 

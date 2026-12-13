@@ -2,7 +2,7 @@
 title: 条款与细则
 heading: Menuva 条款与细则
 effective: 2026年3月22日
-updated: 2026年4月20日
+updated: 2026年12月13日
 ---
 
 本条款与细则（以下简称”条款”）规定了您访问和使用 Menuva 移动应用程序、Menuva 网站（menuva.co.uk）及我们提供的任何相关服务（统称”服务”）的规则。下载、安装、访问或使用本服务即表示您同意本条款。如不同意，请勿使用本服务。本条款应与我们的[隐私政策](/privacy/)、[Cookie 政策](/cookies/)和[投诉程序](/complaints/)一并阅读。
@@ -108,7 +108,7 @@ updated: 2026年4月20日
 
 ## 7. Apple App Store 条款
 
-**7.1** 如果您从 Apple 的 App Store 下载了本应用，以下附加条款适用。这些条款为 Apple 所要求，作为本条款其余部分的补充。
+**7.1** 如果您从 Apple 的 App Store 下载了本应用，以下附加条款适用。这些条款为 Apple 所要求，作为本条款其余部分的补充。本应用已不再提供下载。
 
 **7.2** **确认。** 本条款仅在您与 Menuva 之间订立，而非与 Apple 之间。Menuva 而非 Apple 全权负责本应用及其内容。
 

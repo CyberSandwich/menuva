@@ -2,13 +2,13 @@
 title: Accessibility Statement
 heading: Menuva Accessibility Statement
 effective: 17 March 2026
-updated: 19 April 2026
+updated: 13 December 2026
 ---
 
 This is a voluntary accessibility statement for Menuva, a non-commercial, student-led prototype developed at the University of Warwick. As Menuva is not a public-sector service or commercial product, a formal statement under the Public Sector Bodies (Websites and Mobile Applications) Accessibility Regulations 2018 is not legally required. In support of Warwick's commitment to digital inclusion, this statement describes what we have done so far, where we still have work to do, and how to tell us when something falls short.
 
 > **Key points.**
-> - Menuva is available as an iOS app and a web application at menuva.co.uk
+> - Menuva is available as a web application at menuva.co.uk; the iOS app is no longer on the App Store and is no longer maintained
 > - both platforms are designed with accessibility in mind, including Dynamic Type, good contrast, keyboard access, and simple hierarchy
 > - we aim for Web Content Accessibility Guidelines (WCAG) 2.2 Level AA on the web, but as a student pilot without the budget for formal third-party certification we cannot guarantee full AA compliance across every page
 > - in April 2026 we completed an internal WCAG 2.2 AA audit of the web application and shipped fixes covering the vast majority of findings

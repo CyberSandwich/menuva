@@ -2,7 +2,7 @@
 title: 隐私政策
 heading: Menuva 隐私政策
 effective: 2026年3月22日
-updated: 2026年4月20日
+updated: 2026年12月13日
 ---
 
 本隐私政策根据[英国通用数据保护条例](https://www.legislation.gov.uk/eur/2016/679/contents)（UK GDPR）和[《2018 年数据保护法》](https://www.legislation.gov.uk/ukpga/2018/12/contents)(DPA 2018) 制定。本政策说明当您使用 Menuva iOS 应用程序（以下简称”应用”）和我们运营的 Menuva 网页（以下简称”网站”）（统称”服务”）时，Menuva 如何处理个人数据。Menuva 的设计理念是无需账户且尽量减少数据收集，但某些信息（尤其是位置数据、分析事件数据和在线标识符）仍可能构成 UK GDPR 定义下的个人数据。本政策应与我们的[条款与细则](/terms/)、[Cookie 政策](/cookies/)和[投诉程序](/complaints/)一并阅读。
@@ -213,7 +213,7 @@ updated: 2026年4月20日
 
 ### C. Apple
 
-**6.C.1** Apple 处理 App Store 分发，并向开发者提供汇总的 App Store 指标。
+**6.C.1** Apple 曾处理 App Store 分发，并向开发者提供汇总的 App Store 指标。本应用已不再通过 App Store 分发。
 
 ### D. 参与餐厅（仅限汇总数据）
 

@@ -2,10 +2,10 @@
 title: FAQ
 heading: Menuva FAQ
 effective: 17 March 2026
-updated: 20 April 2026
+updated: 13 December 2026
 ---
 
-Frequently asked questions about Menuva. Applies to the Menuva iOS app (pilot) and the Menuva website (menuva.co.uk).
+Frequently asked questions about Menuva. Applies to the Menuva website (menuva.co.uk) and the Menuva iOS app (pilot), which is no longer available on the App Store; existing installs keep working.
 
 ## 1. What is Menuva
 
@@ -37,7 +37,7 @@ Menuva is a digital menu platform that makes dining-in simple and accessible for
 ## 2. Quick facts
 
 - **Platform:** iPhone (iOS 17+) and menuva.co.uk (web). The website offers menu browsing with reduced functionality compared to the app.
-- **Availability:** Downloadable from every iOS App Store region, intended for UK use
+- **Availability:** The iOS app is no longer available on the App Store; existing installs keep working. The website remains online, intended for UK use
 - **Accounts:** None (no sign-in)
 - **Ordering:** No in-app ordering, payments, or reservations
 - **Venues:** 26 venues as of Spring Term 2025/2026, and growing. See the app or [menuva.co.uk/menus/](/menus/) for the latest list.
@@ -61,17 +61,17 @@ The iOS app requires iPhone with iOS 17 or later. The Menuva website (menuva.co.
 
 ### Where is Menuva available?
 
-The iOS app is downloadable from every App Store region. The website is accessible worldwide. Both are intended for use in the United Kingdom.
+The iOS app is no longer available on the App Store; existing installs keep working. The website is accessible worldwide. Both are intended for use in the United Kingdom.
 
 ## 5. Why iOS only (mobile app)
 
-### Why is the mobile app iOS-only?
+### Why was the mobile app iOS-only?
 
-The Menuva mobile app is currently an iOS-only pilot and proof of concept. The goal is to validate whether Menuva provides genuine value in a real dining environment before expanding further. The Menuva website (menuva.co.uk) also provides menu browsing with reduced functionality.
+The Menuva mobile app was an iOS-only pilot and proof of concept. The goal was to validate whether Menuva provides genuine value in a real dining environment before expanding further. Menuva has since wound down and the app is no longer on the App Store. The Menuva website (menuva.co.uk) also provides menu browsing with reduced functionality.
 
 ### Will there be an Android app?
 
-Android may follow depending on pilot outcomes and feedback.
+No. Menuva has wound down and no further apps are planned.
 
 ### How can I influence what gets built next?
 

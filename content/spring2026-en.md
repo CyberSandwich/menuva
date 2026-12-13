@@ -2,7 +2,7 @@
 title: Spring Break 2026
 heading: Menuva Spring Break 2026
 effective: 21 March 2026
-updated: 19 April 2026
+updated: 13 December 2026
 ---
 
 Menuva's Term 2 (Spring Term 2025/2026) pilot was focused exclusively on venues at the University of Warwick campus. During the spring break (21 March to 27 April 2026), many campus venues will operate on reduced hours or close entirely. As a result, the number of venues available in the app will be significantly lower than during term time.
@@ -17,7 +17,7 @@ Before we look ahead, a quick look back. In a single term, Menuva has:
 
 - surpassed **500 active iOS users**
 - reached **11 venues** and **19 food trucks** on the platform, and growing
-- launched on the [App Store](https://apps.apple.com/us/app/menuva/id6756895068) and expanded the [web experience](https://menuva.co.uk/menus/)
+- launched on the App Store and expanded the [web experience](https://menuva.co.uk/menus/)
 
 Thank you for your continual support as we work to make campus dining simpler, clearer, and more accessible. We are using the spring break to prepare for an even stronger Summer Term.
 
